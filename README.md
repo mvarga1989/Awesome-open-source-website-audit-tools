@@ -112,6 +112,7 @@ A curated list of **websites, browser extensions and desktop apps** to check and
 - 🟢 🆓 [Unlighthouse](https://github.com/harlan-zw/unlighthouse) – Runs Lighthouse on every page of a site and shows a dashboard. (MIT)
 - 🟢 🆓 [sitespeed.io](https://github.com/sitespeedio/sitespeed.io) – Web performance testing and monitoring with real browsers. (MIT)
 - 🟢 🆓 [SEOnaut](https://github.com/StJudeWasHere/seonaut) – Self-hosted SEO audit tool with a web interface. (MIT)
+- 🟢 🆓 [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) – Open-source MCP server that lets AI assistants audit a site: Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling and AI-readiness / AI-visibility checks. (MIT)
 - 🟢 🆓 [Scry](https://github.com/meysam81/scry) – Site audit for SEO, security, performance and accessibility in one Go binary. (Apache-2.0)
 - 🟢 🆓 [Pa11y](https://github.com/pa11y/pa11y) – Automated accessibility testing. (LGPL-3.0)
 - 🟢 🆓 [axe-core](https://github.com/dequelabs/axe-core) – Accessibility testing engine. (MPL-2.0)
