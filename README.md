@@ -71,6 +71,7 @@ A curated list of **websites, browser extensions and desktop apps** to check and
 - 🟢 🆓 🌐 [HTTP Observatory](https://developer.mozilla.org/en-US/observatory) – Mozilla's (MDN) grade of a website's HTTP security headers, with explanations and fixes. [Source](https://github.com/mdn/mdn-http-observatory) (MPL-2.0).
 - 🟢 🆓 🌐 [Internet.nl](https://internet.nl/) – Tests whether a website and its e-mail use modern standards: IPv6, DNSSEC, HTTPS/TLS, security headers, RPKI and more, with clear explanations. Source code under Apache-2.0.
 - 🆓 🌐 [Blacklight](https://themarkup.org/blacklight) – The Markup's privacy inspector: shows third-party trackers, cookies, session recording, keylogging and tracking pixels on any website.
+- 🆓 🌐 [FarSec Website Security Checker](https://farsec.com.pk/security-check.html) – Passive check of a domain: HTTPS, security headers, SPF, DKIM, DMARC, MTA-STS and registered look-alike domains, with a grade and plain-English fixes. No account needed.
 
 ## SEO and AI search visibility
 
